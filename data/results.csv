@@ -1,0 +1,6 @@
+sensor_id,location,pH,turbidity,temperature,missing_flag,safety_status
+1,Lake A,7.2,0.9,25,False,Safe
+2,Lake B,8.7,1.1,23,False,Unsafe (pH too high)
+3,Lake C,0.0,0.5,22,True,Unsafe (missing pH)
+4,Lake D,7.1,0.0,24,True,Unsafe (missing turbidity)
+5,Lake E,6.4,0.8,20,False,Unsafe (pH too low)
